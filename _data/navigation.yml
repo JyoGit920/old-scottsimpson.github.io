@@ -1,11 +1,11 @@
 # main links links
 main:
   - title: "Courses"
-    url: /courses/
+    url: https://www.linkedin.com/learning/instructors/scott-simpson
 
-  - title: "Talks"
-    url: /talks/    
-
+#  - title: "Talks"
+#    url: /talks/    
+#
 #  - title: "Teaching"
 #    url: /teaching/    
 #    
