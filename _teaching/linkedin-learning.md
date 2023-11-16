@@ -1,3 +1,11 @@
+---
+title: "LinkedIn Learning Courses"
+collection: teaching
+type: "Video courses"
+permalink: /teaching/linkedin-learning
+venue: "LinkedIn Learning"
+---
+
 LinkedIn Learning Courses
 =====
 
