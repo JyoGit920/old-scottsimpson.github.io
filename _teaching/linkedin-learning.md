@@ -1,12 +1,3 @@
----
-title: "LinkedIn Learning"
-collection: teaching
-type: "Video course"
-permalink: /teaching/linkedin-learning
-venue: "LinkedIn Learning"
-date: 2023-11-15
----
-
 LinkedIn Learning Courses
 =====
 
